@@ -1,0 +1,202 @@
+/* RESET & GENERAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER & NAVIGATION */
+
+header {
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* SECTION STYLING */
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* ABOUT ME SECTION */
+
+#about {
+    text-align: center;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid #333;
+    border-radius: 5px;
+}
+
+/* PROJECTS SECTION */
+
+.PrepZify-logo {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid #333;
+    border-radius: 5px;
+}
+
+.Barca {
+    width: 625px;
+    height: 450px;
+    object-fit: cover;
+    border: 2px solid #333;
+    border-radius: 5px;
+}
+
+/* SKILLS SECTION */
+
+#skills ul {
+    list-style: none;
+}
+
+#skills li {
+    padding: 8px;
+}
+
+#skills li::before {
+    content: "✓ ";
+    color: green;
+    font-weight: bold;
+}
+
+/* CONTACT FORM */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .profile-photo {
+        width: 100px;
+        height: 120px;
+    }
+}
+
+/* CROSS-BROWSER COMPATIBILITY */
+
+.profile-photo {
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+}
+
+/* LIGHTBOX EFFECT */
+
+#lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#lightbox img {
+    width: auto;
+    height: auto;
+    max-width: 80vw;
+    max-height: 80vh;
+    border-radius: 10px;
+    display: block;
+}

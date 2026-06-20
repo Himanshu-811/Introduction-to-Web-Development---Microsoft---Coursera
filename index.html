@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio website showcasing skills, projects, and contact information.">
+    <title>Himanshu Kumar | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>HIMANSHU KUMAR</h1>
+        <nav role="navigation" aria-label="Main Navigation">
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <section id="about">
+        <h2>ABOUT ME</h2>
+        <img src="HK photo.jpg" alt="Photo of Himanshu Kumar" class="profile-photo">
+        <p>
+            Motivated and detail-oriented Computer Science and Engineering student with a strong foundation in programming languages 
+            such as C, Python, and Core Java, along with knowledge of data structures and algorithms. 
+            Familiar with web technologies including HTML, CSS, and SQL. Passionate about learning, problem-solving, 
+            and building efficient solutions. Seeking opportunities to gain practical experience, enhance my skills, 
+            and contribute effectively to organizational growth.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>SKILLS</h2>
+        <ul>
+            <li>C, Python, Core Java, DSA</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Numpy, Pandas, SQL</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>PROJECTS</h2>
+        <article>
+            <h3>Project 1 : PrepZify (Group Project)</h3>
+            <figure>
+                <img src="PrepZify - Logo.jpg" class="PrepZify-logo">
+                <figcaption>PrepZify</figcaption>
+            </figure>
+            <p>An AI-powered placement readiness platform that helps students improve resumes, skills, and interview preparation.</p>
+        </article>
+
+        <article>
+            <h3>Project 2 : Barcelona Goal Prediction System (Group Project)</h3>
+            <figure>
+                <img src="Picture1.png" class="Barca">
+                <figcaption>Barca Goal Prediction System</figcaption>
+            </figure>
+            <p>Machine learning group project that analyzes football shots and predicts goal probabilities.</p>
+        </article>
+    </section>
+
+    <section id="contact">
+        <h2>CONTACT ME</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Himanshu Kumar. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
